@@ -16,7 +16,7 @@ dependencies {
 }
 ```
 
-### 配置网络请求
+### 第二步配置网络请求
 ```
 AvenueNet.init(this)
                 .withApiHost("http://172.16.133.60:8080/") //配置主机地址
