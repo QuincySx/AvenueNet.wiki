@@ -3,13 +3,13 @@
 
 ```
 allprojects {
-		repositories {
-			...
-			maven { url 'https://jitpack.io' }
-		}
+	repositories {
+		...
+		maven { url 'https://jitpack.io' }
 	}
+}
 
 dependencies {
-	        compile 'com.github.QuincySx:AvenueNet:0.1-bate'
-	}
+        compile 'com.github.QuincySx:AvenueNet:0.1-bate'
+}
 ```
